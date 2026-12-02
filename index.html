@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=send" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=call" />
+</head>
+<body>
+
+    <!-- NavBar -->
+    <nav>
+        <h1 class="logo">Aravind</h1>
+        
+        <ul>
+            <li><a href="#main1">home</a></li>
+            <li><a href="#about1">about</a></li>
+            <li><a href="#skill1">Skills</a></li>
+            <li><a href="#projects">projects</a></li>
+
+        </ul>
+        <button onclick="navigate()">contact me</button>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <main id="main1">
+        <aside class="left">
+            <h3>Hello</h3>
+            <h1>I am <span>Aravind</span></h1>
+            <h2>Java FullStack Developer</h2>
+            <p> Building modern web applications and passionate about backend , frontend , problem-solving and creating real-world software applications </p>
+
+            <button>Hire Me</button>
+        </aside>
+        <aside class="right">
+            <img src="./image/image.png" alt="">
+        </aside>
+    </main>
+
+    <section id="about1">
+        <h1>About Me</h1>
+        <aside class="left1">
+            <h1>Aravind</h1>
+            <h4>Java FullStack Developer</h4>
+        </aside>
+        <aside class="right1">
+            <p>
+               I’m a passionate Full Stack Developer who enjoys building modern, scalable, and user-friendly web applications. I work across both frontend and backend development, creating responsive user interfaces and developing secure, reliable server-side applications. 
+               My primary technologies include <strong> Java, Spring Boot, Hibernate, React, JavaScript, HTML, CSS, SQL, and REST APIs</strong>. I enjoy solving real-world problems through clean and efficient code and continuously learning new technologies to improve my development skills.
+            </p>
+            <p><strong>My goal is to build impactful software that provides a great user experience while maintaining clean, maintainable, and scalable architecture.</strong></p>
+        </aside>
+    </section>
+
+    <!-- about section -->
+
+    <section id="skill1">
+        <h1>what i do</h1>
+        <p>I am skilled and passionate web designer with experience in creating visually appealing and user-friendly websites.</p>
+
+        <div class="card">
+            <h2>Frontend Development</h2>
+            <p>
+                HTML, CSS, JavaScript and React.
+                Building responsive and interactive
+                user interfaces.
+            </p>
+        </div>
+        <div class="card">
+            <h2>Java Programming</h2>
+            <p>
+                Core Java, OOP concepts, Collections,
+                Exception Handling, Multithreading
+                and Data Structures.
+            </p>
+        </div>
+        <div class="card">
+            <h2>Backend Development</h2>
+            <p>
+                Spring Boot, Spring MVC, REST APIs,
+                Dependency Injection ,hibernate and
+                backend application development.
+            </p>
+        </div>
+        <div class="card">
+            <h2>Database Management</h2>
+            <p>
+                SQL, PostgreSQL, database design,
+                CRUD operations, joins and
+                database integration.
+            </p>
+        </div>
+    </section>
+
+    <!-- my project -->
+
+    <section id="projects">
+        <h1>My projects</h1>
+        <p>Here are some projects i have developed using HTML,CSS,Javascript,React and Springboot plus some tools.</p>
+
+        <div class="inner">
+            <div class="projectCard">
+            <img src="./image/Blog-cover-69.png" alt="">
+            <h3>Real-Time Private Chat Application</h3>
+            <p>Developed a full-stack real-time chat application that enables users to communicate through private one-to-one messaging. Built the frontend using React.js and the backend using Java and Spring Boot. Implemented WebSocket communication with STOMP and SockJS to enable real-time message delivery. Integrated Spring Security for authentication and PostgreSQL for storing user details and chat messages. 
+               Used Hibernate for database operations and entity relationship management, providing secure and efficient communication between users.</p>
+        </div>
+
+        <div class="projectCard">
+            <img src="./image/Screenshot 2026-12-01 093655.png" alt="">
+            <h3>Employee Management System</h3>
+            <p>Developed a full-stack Employee Management System that simplifies employee data management by providing features to add, view, update, and delete employee records.
+               Built the frontend using React.js and the backend using Java, Spring Boot, and Hibernate, with PostgreSQL for database management. Implemented RESTful APIs to enable seamless communication between the frontend and backend, ensuring efficient data handling and smooth application performance. 
+            </p>
+        </div>
+
+        <div class="projectCard">
+            <img src="./image/image1.jpg" alt="">
+            <h3>todo app</h3>
+            <p>Developed a Todo Application to help users efficiently manage their daily tasks and activities. Built an interactive and responsive user interface using React.js, allowing users to add, view, edit, delete, and track their tasks. 
+            Implemented task management functionality using React Hooks and state management to ensure smooth updates and an improved user experience. Focused on creating a simple, user-friendly interface to improve productivity and task organization.</p>
+        </div>
+
+        <div class="projectCard">
+            <img src="./image/image2.jpg" alt="">
+            <h3>Weather app</h3>
+            <p>Developed a responsive Weather Application that provides real-time weather information for different locations. Built the user interface using React.js and JavaScript, and integrated a Weather API to fetch and display live weather data. 
+               Implemented search functionality to retrieve weather conditions based on city names, displaying temperature, humidity, wind speed, and weather conditions. Focused on creating a user-friendly interface with dynamic weather updates and an intuitive user experience.</p>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- contact -->
+
+    <section id="contacts">
+        <h1>Contact Me</h1>
+        <p>Please fill out the form below to discuss any work opportunities.</p>
+
+        <div>
+            <li><i class="material-symbols-outlined">send</i> aravindmahi66@gmail.com</li>
+            <li><i class="material-symbols-outlined">call</i> 6383592646</li>
+
+        </div>
+
+        <form action="" id="contact-form">
+            <input type="text" placeholder="enter your name" id="name" name="from_name">
+            <input type="email" placeholder="enter your email" id="email" name="from_email">
+            <textarea placeholder="your message" id="message" name="message"></textarea>
+            <button id="submit-btn">Submit</button>
+            <p id="form-status"></p>
+        </form>
+    </section>
+
+    <!-- footer -->
+
+    <footer>
+        <p> Copyright &copy; MyPortfolio All Rights Reserved </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="./hi.js"></script>
+</body>
+</html>
